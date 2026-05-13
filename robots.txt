@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yibox.luopeike.com/sitemap.xml
